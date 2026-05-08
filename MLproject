@@ -1,0 +1,9 @@
+name: credit-scoring
+
+conda_env: environment.yml
+
+entry_points:
+  main:
+    parameters:
+      data_path: {type: str, default: data/raw}
+    command: "python -m src.models.train --data_path {data_path}"

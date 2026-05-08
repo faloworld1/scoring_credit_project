@@ -1,0 +1,5 @@
+stages:
+  prepare:
+    cmd: echo "Prepare data"
+    deps: []
+    outs: []
